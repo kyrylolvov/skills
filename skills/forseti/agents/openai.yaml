@@ -1,0 +1,7 @@
+interface:
+  display_name: "Forseti"
+  short_description: "Engineering judgment for design, code, and review"
+  default_prompt: "Use $forseti to review this change for clarity, ownership, contract risks, and test gaps."
+
+policy:
+  allow_implicit_invocation: false
