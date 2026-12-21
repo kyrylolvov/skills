@@ -1,0 +1,7 @@
+interface:
+  display_name: "Baldr"
+  short_description: "Frontend that looks designed, not generated"
+  default_prompt: "Use $baldr to audit this page for generated-looking design, missing states, and layout shifts."
+
+policy:
+  allow_implicit_invocation: false
